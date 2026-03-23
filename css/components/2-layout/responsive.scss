@@ -1,0 +1,338 @@
+// 1800px
+@include xxxxxxlg-xxxxxxxlg {
+  @include header-xxxxxxlg-xxxxxxxlg;
+}
+// 1640px
+@include xxxxxlg-xxxxxxlg {
+  h1 {
+    font-size: 85px;
+    &.big {
+      font-size: 95px;
+    }
+    &.big {
+      font-size: 95px;
+    }
+  }
+  @include header-xxxxxlg-xxxxxxlg;
+  @include nav-xxxxxlg-xxxxxxlg;
+  @include hero-xxxxxlg-xxxxxxlg;
+  @include faq-xxxxxlg-xxxxxxlg;
+
+  // detail page
+  @include info-xxxxxlg-xxxxxxlg;
+
+  // about page
+  @include about-xxxxxlg-xxxxxxlg;
+  @include career-xxxxxlg-xxxxxxlg;
+}
+// 1450px
+@include xxxxlg-xxxxxlg {
+  h1 {
+    font-size: 75px;
+    &.big {
+      font-size: 90px;
+    }
+  }
+  h2 {
+    font-size: 80px;
+    &.big {
+      font-size: 90px;
+    }
+    &.ex {
+      font-size: 80px;
+    }
+  }
+  @include features-xxxxlg-xxxxxlg;
+  @include footer-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  h1 {
+    font-size: 70px;
+    &.big {
+      font-size: 85px;
+    }
+  }
+  h2 {
+    &.big {
+      font-size: 85px;
+    }
+    &.ex {
+      font-size: 75px;
+    }
+  }
+  p {
+    &.big {
+      font-size: 23px;
+    }
+  }
+  @include header-xxxlg-xxxxlg;
+  @include nav-xxxlg-xxxxlg;
+  @include hero-xxxlg-xxxxlg;
+  @include faq-xxxlg-xxxxlg;
+  @include footer-xxxlg-xxxxlg;
+
+  // treatments page
+  @include intro-xxxlg-xxxxlg;
+  @include overview-xxxlg-xxxxlg;
+  @include request-xxxlg-xxxxlg;
+
+  // detail page
+  @include info-xxxlg-xxxxlg;
+  @include results-xxxlg-xxxxlg;
+
+  // about page
+  @include about-xxxlg-xxxxlg;
+  @include career-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  h1 {
+    font-size: 65px;
+    &.big {
+      font-size: 78px;
+    }
+  }
+  h2 {
+    font-size: 76px;
+    &.big {
+      font-size: 75px;
+    }
+    &.ex {
+      font-size: 70px;
+    }
+  }
+  h3 {
+    font-size: 52px;
+  }
+
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include features-xlg-xxlg;
+  @include faq-xlg-xxlg;
+  @include footer-xlg-xxlg;
+
+  // detail page
+  @include info-xlg-xxlg;
+
+  // about page
+  @include career-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1 {
+    font-size: 60px;
+  }
+  h2 {
+    font-size: 72px;
+    &.big {
+      font-size: 70px;
+    }
+    &.ex {
+      font-size: 62px;
+    }
+  }
+  h4 {
+    &.big {
+      font-size: 28px;
+    }
+  }
+  .button {
+    font-size: 12px;
+    padding: 10px 15px;
+  }
+  .input {
+    max-width: 438px;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include hero-lg-xlg;
+  @include features-lg-xlg;
+  @include treatment-lg-xlg;
+  @include faq-lg-xlg;
+  @include reviews-lg-xlg;
+
+  // treatments page
+  @include intro-lg-xlg;
+  @include overview-lg-xlg;
+  @include request-lg-xlg;
+
+  // detail page
+  @include results-lg-xlg;
+
+  // about page
+  @include about-lg-xlg;
+}
+// 930px
+@include md-lg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    &.big {
+      font-size: 74px;
+    }
+  }
+  h2 {
+    font-size: 60px;
+    &.big {
+      font-size: 60px;
+    }
+    &.ex {
+      font-size: 56px;
+    }
+  }
+  @include header-md-lg;
+  @include nav-md-lg;
+  @include hero-md-lg;
+  @include faq-md-lg;
+  @include footer-md-lg;
+
+  // detail page
+  @include info-md-lg;
+  @include results-md-lg;
+
+  // about page
+  @include about-md-lg;
+  @include career-md-lg;
+}
+// 750px
+@include sm-md {
+  h1 {
+    font-size: 54px;
+    &.big {
+      font-size: 68px;
+    }
+  }
+  h2 {
+    font-size: 52px;
+    &.big {
+      font-size: 52px;
+    }
+    &.ex {
+      font-size: 52px;
+    }
+  }
+  h3 {
+    font-size: 42px;
+  }
+  p {
+    &.big {
+      font-size: 20px;
+    }
+  }
+  .input {
+    width: 100%;
+    max-width: unset;
+    margin: 0 0 25px 0;
+    &:last-child {
+      margin: 0;
+    }
+  }
+  @include hero-sm-md;
+  @include features-sm-md;
+  @include faq-sm-md;
+  @include footer-sm-md;
+
+  // treatments page
+  @include intro-sm-md;
+  @include overview-sm-md;
+  @include request-sm-md;
+
+  // detail page
+  @include info-sm-md;
+
+  // about page
+  @include about-sm-md;
+  @include career-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include hero-sm-md-extra;
+  @include features-sm-md-extra;
+  @include treatment-sm-md-extra;
+  @include faq-sm-md-extra;
+  @include reviews-sm-md-extra;
+
+  // treatments page
+  @include overview-sm-md-extra;
+
+  // detail page
+  @include results-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 40px;
+    &.big {
+      font-size: 48px;
+    }
+  }
+  h2 {
+    font-size: 38px;
+    &.big {
+      font-size: 38px;
+    }
+    &.ex {
+      font-size: 38px;
+    }
+  }
+  h3 {
+    font-size: 34px;
+  }
+  p {
+    &.big {
+      font-size: 16px;
+    }
+  }
+  .input {
+    input,
+    select,
+    textarea {
+      font-size: 13px;
+    }
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include hero-xsm-sm;
+  @include features-xsm-sm;
+  @include treatment-xsm-sm;
+  @include faq-xsm-sm;
+  @include reviews-xsm-sm;
+  @include footer-xsm-sm;
+
+  // treatments page
+  @include intro-xsm-sm;
+  @include overview-xsm-sm;
+  @include request-xsm-sm;
+
+  // detail page
+  @include info-xsm-sm;
+  @include results-xsm-sm;
+
+  // about page
+  @include about-xsm-sm;
+  @include career-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  h1 {
+    font-size: 35px;
+  }
+
+  @include hero-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}

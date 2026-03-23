@@ -1,0 +1,596 @@
+.info {
+  padding: 80px 0 150px;
+  position: relative;
+  .auto__container {
+    position: static;
+  }
+  &__inner {
+    &-main {
+      max-width: 930px;
+      width: calc(100% - 750px);
+    }
+    &-content {
+      margin-bottom: 80px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    h3 {
+      margin-bottom: 35px;
+      &.mob {
+        display: none;
+      }
+    }
+  }
+  &__side {
+    position: absolute;
+    top: -55px;
+    right: 0;
+    z-index: 2;
+    width: 730px;
+    display: flex;
+    flex-direction: column;
+    &-text {
+      font-size: 13px;
+      line-height: 16px;
+      font-weight: 500;
+      text-align: end;
+      padding-right: 100px;
+      sup {
+        width: 10px;
+        height: 10px;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+  &Item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 24px 30px;
+    background-color: $white;
+    border: 1px solid #ababab;
+    margin-bottom: 15px;
+    color: $main;
+    &:last-child {
+      margin: 0;
+    }
+    &__icon {
+      width: 58px;
+      height: 58px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      margin-right: 30px;
+      &.mid {
+        img {
+          width: 94%;
+          max-width: 54px;
+        }
+      }
+      &.sm {
+        img {
+          width: 87%;
+          max-width: 50px;
+        }
+      }
+      img {
+        width: 100%;
+      }
+    }
+    &__content {
+      width: calc(100% - 88px);
+    }
+    h6 {
+      font-family: $mainFont;
+      font-size: 20px;
+      line-height: 100%;
+      letter-spacing: -0.02em;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 20px;
+      line-height: 100%;
+      font-weight: 300;
+      letter-spacing: 0.05em;
+      sup {
+        width: 10px;
+        height: 10px;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+  .faqItem {
+    h5 {
+      font-size: 27px;
+    }
+  }
+}
+// 1640px
+@mixin info-xxxxxlg-xxxxxxlg {
+  .info {
+    padding: 80px 0 130px;
+    &__side {
+      width: 580px;
+      &-text {
+        padding-right: 40px;
+      }
+    }
+    &__inner {
+      &-main {
+        width: calc(100% - 580px);
+      }
+      h3 {
+        margin-bottom: 24px;
+      }
+    }
+  }
+}
+// 1380px
+@mixin info-xxxlg-xxxxlg {
+  .info {
+    &__side {
+      width: 430px;
+      &-text {
+        font-size: 11px;
+      }
+    }
+    &__inner {
+      &-main {
+        width: calc(100% - 430px);
+      }
+    }
+    &Item {
+      padding: 20px 24px;
+      margin-bottom: 13px;
+      &__icon {
+        width: 50px;
+        height: 50px;
+        margin-right: 24px;
+        &.mid {
+          img {
+            width: 94%;
+            max-width: 48px;
+          }
+        }
+        &.sm {
+          img {
+            width: 87%;
+            max-width: 44px;
+          }
+        }
+        img {
+          width: 100%;
+        }
+      }
+      &__content {
+        width: calc(100% - 74px);
+      }
+      h6 {
+        font-family: $mainFont;
+        font-size: 16px;
+        margin-bottom: 6px;
+      }
+      p {
+        font-size: 16px;
+      }
+    }
+  }
+}
+// 1180px
+@mixin info-xlg-xxlg {
+  .info {
+    &__side {
+      top: -48px;
+      width: 450px;
+      transform: translateX(calc(100% - 100px));
+      &-text {
+        display: none;
+      }
+    }
+    &__inner {
+      &-main {
+        width: calc(100% - 120px);
+      }
+      h3 {
+        font-size: 62px;
+        margin-bottom: 16px;
+      }
+    }
+    &Item {
+      transition: 0.3s ease;
+      cursor: pointer;
+      &:hover {
+        transform: translateX(calc(-100% + 100px));
+      }
+    }
+    .faqItem {
+      h5 {
+        font-size: 22px;
+      }
+    }
+  }
+}
+// 930px
+@mixin info-md-lg {
+  .info {
+    &__inner {
+      &-main {
+        width: calc(100% - 100px);
+      }
+      &-content {
+        margin-bottom: 54px;
+      }
+    }
+  }
+}
+// 750px
+@mixin info-sm-md {
+  .info {
+    padding: 60px 0 100px;
+    &__side {
+      top: unset;
+      right: unset;
+      width: 100%;
+      position: relative;
+      transform: translate(0);
+      margin-bottom: 70px;
+      &-text {
+        display: block;
+        padding-right: 80px;
+      }
+    }
+    &Item {
+      transform: translate(0) !important;
+    }
+    &__inner {
+      &-main {
+        width: 100%;
+      }
+      h3 {
+        font-size: 52px;
+        &.mob {
+          display: block;
+        }
+        &.desc {
+          display: none;
+        }
+      }
+    }
+    .faqItem {
+      h5 {
+        font-size: 18px;
+      }
+    }
+  }
+}
+// 540px
+@mixin info-xsm-sm {
+  .info {
+    padding: 40px 0 70px;
+    &__side {
+      margin-bottom: 40px;
+      &-text {
+        font-size: 9px;
+        padding-right: 20px;
+        sup {
+          width: 6px;
+          height: 6px;
+        }
+      }
+    }
+    &__inner {
+      &-content {
+        margin-bottom: 35px;
+      }
+      h3 {
+        font-size: 38px;
+      }
+    }
+    &Item {
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      &__icon {
+        width: 36px;
+        height: 36px;
+        margin-right: 14px;
+      }
+      &__content {
+        width: calc(100% - 50px);
+      }
+      h6 {
+        font-size: 14px;
+      }
+      p {
+        font-size: 14px;
+        sup {
+          width: 6px;
+          height: 6px;
+        }
+      }
+    }
+    .faqItem {
+      h5 {
+        font-size: 16px;
+      }
+    }
+  }
+}
+.results {
+  padding: 135px 0 145px;
+  &__inner {
+    &-title {
+      max-width: 1360px;
+      margin-bottom: 60px;
+      h6 {
+        margin-bottom: 24px;
+      }
+      p {
+        font-weight: 300;
+        letter-spacing: -0.02em;
+      }
+    }
+    &-slider {
+      margin: 0 -6px;
+    }
+    &-foot {
+      padding-top: 60px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+    &-arrows {
+      width: 230px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      button {
+        width: 34px;
+        height: 34px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        background-color: transparent;
+        transition: 0.3s ease;
+        opacity: 1;
+        z-index: 3;
+        img {
+          width: 100%;
+        }
+      }
+    }
+    .slick {
+      &-track {
+        display: flex !important;
+      }
+      &-slide {
+        margin: 0 6px;
+        height: unset !important;
+     
+      }
+      &-list {
+        overflow: visible !important;
+      }
+    }
+    h2 {
+      margin-bottom: 30px;
+    }
+  }
+  &Item {
+    display: flex !important;
+    opacity: 0.46;
+    transition: 0.3s ease;
+    cursor: pointer;
+    &:hover {
+      opacity: 1;
+    }
+    &__inner {
+      width: 100%;
+      position: relative;
+      padding-bottom: 100%;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+  }
+  &Note {
+    display: flex;
+    align-items: center;
+    max-width: 885px;
+    width: calc(100% - 280px);
+    &__icon {
+      width: 52px;
+      height: 52px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-right: 20px;
+      img {
+        width: 100%;
+      }
+    }
+    p {
+      width: calc(100% - 72px);
+      opacity: 0.73;
+      font-weight: 500;
+    }
+  }
+  .custom_paging {
+    position: absolute;
+    z-index: 3;
+    bottom: -107px;
+    right: 4px;
+    font-family: $poppins;
+    width: 230px;
+    padding: 0 40px;
+    text-align: center;
+    li {
+      display: none;
+      &.slick-active {
+        display: block;
+      }
+    }
+
+    b {
+      font-size: 62px;
+      line-height: 100%;
+      letter-spacing: 0.05em;
+      color: $main;
+      font-weight: 500;
+    }
+    span {
+      opacity: 0.38;
+      font-size: 22px;
+      line-height: 100%;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+    }
+  }
+}
+// 1380px
+@mixin results-xxxlg-xxxxlg {
+  .results {
+    padding: 90px 0 120px;
+    &__inner {
+      &-arrows {
+        width: 175px;
+        button {
+          width: 25px;
+          height: 25px;
+        }
+      }
+      &-foot {
+        padding-top: 45px;
+      }
+    }
+    .custom_paging {
+      bottom: -82px;
+      width: 175px;
+      padding: 0 30px;
+      b {
+        font-size: 48px;
+      }
+      span {
+        font-size: 17px;
+      }
+    }
+  }
+}
+// 1024px
+@mixin results-lg-xlg {
+  .results {
+    &__inner {
+      &-title {
+        margin-bottom: 44px;
+        h6 {
+          font-size: 17px;
+          margin-bottom: 12px;
+        }
+      }
+      h2 {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}
+// 930px
+@mixin results-md-lg {
+  .results {
+    padding: 85px 0;
+    &__inner {
+      &-foot {
+        flex-direction: column;
+        align-items: flex-end;
+      }
+      &-arrows {
+        margin-bottom: 30px;
+      }
+      h2 {
+        br {
+          display: none;
+        }
+      }
+    }
+    &Note {
+      width: 100%;
+      order: 2;
+      &__icon {
+        width: 44px;
+        height: 44px;
+      }
+    }
+  }
+}
+// 650px
+@mixin results-sm-md-extra {
+  .results {
+    &Note {
+      flex-direction: column;
+      align-items: flex-start;
+      &__icon {
+        width: 44px;
+        height: 44px;
+        margin: 0 0 12px 0;
+      }
+      p {
+        width: 100%;
+      }
+    }
+  }
+}
+// 540px
+@mixin results-xsm-sm {
+  .results {
+    padding: 60px 0;
+    &__inner {
+      &-foot {
+        padding-top: 35px;
+      }
+      &-arrows {
+        width: 130px;
+        button {
+          width: 18px;
+          height: 18px;
+        }
+      }
+      h2 {
+        margin-bottom: 14px;
+      }
+    }
+    &Note {
+      &__icon {
+        width: 36px;
+        height: 36px;
+      }
+      p {
+        font-size: 15px;
+      }
+    }
+    .custom_paging {
+      bottom: -63px;
+      width: 130px;
+      padding: 0 22px;
+      b {
+        font-size: 35px;
+      }
+      span {
+        font-size: 14px;
+      }
+    }
+  }
+}

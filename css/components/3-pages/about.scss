@@ -1,0 +1,578 @@
+.about {
+  padding-bottom: 175px;
+  &__inner {
+    &-row {
+      display: flex;
+      justify-content: space-between;
+    }
+    &-text {
+      display: none;
+    }
+  }
+  &Image {
+    width: calc(45% - 28px);
+    max-width: 700px;
+    margin-top: -70px;
+    &__inner {
+      width: 100%;
+      padding-bottom: 150%;
+      position: relative;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+  }
+  &Content {
+    width: calc(55% - 28px);
+    max-width: 810px;
+    padding-top: 115px;
+    &__sign {
+      width: 675px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transform: translateX(-25%);
+      img {
+        width: 100%;
+      }
+    }
+    h6 {
+      font-size: 18px;
+      margin-bottom: 16px;
+      font-weight: 300;
+    }
+    h3 {
+      margin-bottom: 20px;
+      br {
+        display: none;
+      }
+    }
+    p {
+      font-size: 23px;
+      margin-bottom: 35px;
+      font-weight: 300;
+      line-height: 150%;
+      &.big {
+        font-size: 25px;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+      }
+      span {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+// 1640px
+@mixin about-xxxxxlg-xxxxxxlg {
+  .about {
+    &Image {
+      margin-top: -36px;
+      margin-left: -40px;
+      width: calc(47% - 8px);
+    }
+    &Content {
+      width: calc(53% - 8px);
+      padding-top: 70px;
+      &__sign {
+        width: 470px;
+        transform: translateX(-23%);
+      }
+      p {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}
+// 1380px
+@mixin about-xxxlg-xxxxlg {
+  .about {
+    padding-bottom: 140px;
+    &__inner {
+      &-row {
+        margin-bottom: 90px;
+      }
+      &-text {
+        display: block;
+        p {
+          font-size: 22px;
+        }
+      }
+    }
+    &Content {
+      &__sign {
+        transform: translateX(-18%);
+      }
+      p {
+        &.big {
+          font-size: 22px;
+        }
+        &.mobRem {
+          display: none;
+        }
+      }
+    }
+  }
+}
+// 1024px
+@mixin about-lg-xlg {
+  .about {
+    padding-bottom: 120px;
+    &Image {
+      width: calc(50% + 8px);
+      margin-left: -70px;
+    }
+    &Content {
+      width: calc(50% + 8px);
+      h3 {
+        font-size: 62px;
+        br {
+          display: block;
+        }
+      }
+    }
+  }
+}
+// 930px
+@mixin about-md-lg {
+  .about {
+    padding-bottom: 96px;
+    &__inner {
+      &-row {
+        margin-bottom: 60px;
+      }
+      &-text {
+        p {
+          font-size: 19px;
+        }
+      }
+    }
+    &Image {
+      width: calc(52% + 20px);
+      margin-left: -70px;
+    }
+    &Content {
+      width: calc(48% + 20px);
+      padding-top: 50px;
+      &__sign {
+        width: 100%;
+        transform: translateX(-12%);
+      }
+      h3 {
+        font-size: 62px;
+      }
+      p {
+        margin-bottom: 24px;
+        &.big {
+          font-size: 19px;
+        }
+      }
+    }
+  }
+}
+// 750px
+@mixin about-sm-md {
+  .about {
+    padding: 56px 0 96px;
+    &__inner {
+      &-row {
+        flex-direction: column;
+        margin: 0;
+      }
+      &-text {
+        display: none;
+      }
+    }
+    &Image {
+      width: 100%;
+      margin: 0;
+      order: 2;
+    }
+    &Content {
+      width: 100%;
+      max-width: unset;
+      margin-bottom: 60px;
+      padding: 0;
+      &__sign {
+        display: none;
+      }
+      p {
+        font-size: 19px;
+        margin-bottom: 30px;
+        &.mobRem {
+          display: block;
+          margin: 0;
+        }
+      }
+      h3 {
+        font-size: 52px;
+      }
+    }
+  }
+}
+// 540px
+@mixin about-xsm-sm {
+  .about {
+    padding: 40px 0 70px;
+    &Content {
+      margin-bottom: 40px;
+      h6 {
+        font-size: 15px;
+      }
+      p {
+        font-size: 16px;
+        margin-bottom: 20px;
+        &.big {
+          font-size: 16px;
+        }
+      }
+      h3 {
+        font-size: 38px;
+      }
+    }
+  }
+}
+.career {
+  padding: 110px 0 260px;
+  position: relative;
+  min-height: 1550px;
+  &__image {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 46%;
+    max-width: 830px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    z-index: 3;
+    pointer-events: none;
+    img {
+      width: 100%;
+    }
+  }
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    &-title {
+      width: calc(40% - 20px);
+      max-width: 570px;
+      h6 {
+        font-weight: 300;
+        margin-bottom: 16px;
+      }
+      p {
+        margin-bottom: 30px;
+        font-size: 23px;
+        line-height: 150%;
+        letter-spacing: -0.02em;
+        font-weight: 300;
+      }
+    }
+    &-content {
+      width: calc(60% - 20px);
+      max-width: 910px;
+      display: flex;
+      flex-direction: column;
+      padding-top: 90px;
+    }
+    h2 {
+      margin-bottom: 20px;
+    }
+  }
+  &Item {
+    padding: 50px 0;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #8f8d92;
+    &:first-child {
+      border-top: 1px solid #8f8d92;
+    }
+    &__title {
+      width: 280px;
+    }
+    &__text {
+      width: calc(100% - 280px);
+      max-width: 610px;
+    }
+    h4 {
+      font-size: 50px;
+      line-height: 100%;
+      letter-spacing: -0.04em;
+      b {
+        font-weight: 400;
+      }
+      span {
+        font-family: $mainFont;
+        font-size: 80%;
+        line-height: 100%;
+        opacity: 0.73;
+        margin-bottom: 10px;
+        display: block;
+      }
+    }
+    p {
+      line-height: 140%;
+    }
+    ul {
+      li {
+        padding-left: 18px;
+        position: relative;
+        &::before {
+          position: absolute;
+          top: 12px;
+          left: 0;
+          width: 5px;
+          height: 2px;
+          content: "";
+          background-color: $main;
+        }
+      }
+    }
+  }
+}
+// 1640px
+@mixin career-xxxxxlg-xxxxxxlg {
+  .career {
+    padding: 80px 0 220px;
+    min-height: 1380px;
+    &__inner {
+      &-content {
+        padding-top: 70px;
+      }
+      h2 {
+        font-size: 80px;
+      }
+    }
+    &Item {
+      padding: 30px 0;
+      &__title {
+        width: 230px;
+      }
+      &__text {
+        width: calc(100% - 250px);
+      }
+      h4 {
+        font-size: 45px;
+      }
+    }
+  }
+}
+// 1380px
+@mixin career-xxxlg-xxxxlg {
+  .career {
+    padding: 80px 0 170px;
+    min-height: 1180px;
+    &__inner {
+      &-title {
+        width: calc(38% - 12px);
+        h6 {
+          font-size: 18px;
+        }
+        p {
+          font-size: 18px;
+        }
+      }
+      &-content {
+        width: calc(62% - 12px);
+      }
+      h2 {
+        &.ex {
+          font-size: 60px;
+        }
+      }
+    }
+    &Item {
+      padding: 24px 0;
+      &__title {
+        width: 180px;
+      }
+      &__text {
+        width: calc(100% - 200px);
+      }
+      h4 {
+        font-size: 32px;
+      }
+      p {
+        font-size: 15px;
+      }
+    }
+  }
+}
+// 1180px
+@mixin career-xlg-xxlg {
+  .career {
+    padding: 80px 0 325px;
+    overflow: hidden;
+    min-height: unset;
+    &__image {
+      width: 490px;
+      transform: translate(-20%, 20%);
+    }
+    &__inner {
+      flex-direction: column;
+      &-title {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 60px;
+        p {
+          font-size: 22px;
+        }
+        .button {
+          font-size: 15px;
+          padding: 14px 18px;
+        }
+      }
+      &-content {
+        width: 100%;
+        max-width: unset;
+        padding: 0;
+      }
+      h2 {
+        &.ex {
+          font-size: 62px;
+        }
+        br {
+          display: none;
+        }
+      }
+    }
+    &Item {
+      padding: 45px 0;
+      &__title {
+        width: 240px;
+      }
+      &__text {
+        width: calc(100% - 260px);
+      }
+      h4 {
+        font-size: 45px;
+      }
+      p {
+        font-size: 18px;
+      }
+    }
+  }
+}
+// 930px
+@mixin career-md-lg {
+  .career {
+    &__image {
+      width: 400px;
+    }
+    &Item {
+      &__title {
+        width: 180px;
+      }
+      &__text {
+        width: calc(100% - 200px);
+      }
+      h4 {
+        font-size: 34px;
+        span {
+          margin-bottom: 5px;
+        }
+      }
+      p {
+        font-size: 16px;
+      }
+    }
+  }
+}
+// 750px
+@mixin career-sm-md {
+  .career {
+    &__inner {
+      &-title {
+        h6 {
+          font-size: 17px;
+        }
+        p {
+          font-size: 19px;
+        }
+      }
+      h2 {
+        &.ex {
+          font-size: 52px;
+        }
+      }
+    }
+    &Item {
+      flex-direction: column;
+      &__title {
+        width: 100%;
+        max-width: unset;
+        margin-bottom: 24px;
+      }
+      &__text {
+        width: 100%;
+        max-width: unset;
+      }
+      h4 {
+        font-size: 41px;
+        span {
+          margin-bottom: 3px;
+        }
+      }
+      p {
+        font-size: 18px;
+      }
+    }
+  }
+}
+// 540px
+@mixin career-xsm-sm {
+  .career {
+    padding: 50px 0 270px;
+    &__image {
+      width: 320px;
+    }
+    &__inner {
+      &-title {
+        margin-bottom: 40px;
+        h6 {
+          font-size: 15px;
+        }
+        p {
+          font-size: 16px;
+          margin-bottom: 20px;
+        }
+        .button {
+          font-size: 13px;
+          padding: 10px 15px;
+        }
+      }
+      h2 {
+        &.ex {
+          font-size: 38px;
+        }
+      }
+    }
+    &Item {
+      flex-direction: column;
+      padding: 30px 0;
+      &__title {
+        margin-bottom: 18px;
+      }
+      h4 {
+        font-size: 26px;
+      }
+      p {
+        font-size: 13px;
+      }
+      ul {
+        li  {
+          padding-left: 12px;
+          &::before {
+            width: 4px;
+            height: 1px;
+            top: 8px;
+          }
+        }
+      }
+    }
+  }
+}

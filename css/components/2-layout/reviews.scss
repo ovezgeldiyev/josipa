@@ -1,0 +1,225 @@
+.reviews {
+  padding: 135px 0 56px;
+  background: radial-gradient(
+    50% 50%,
+    rgb(202, 216, 175) 0%,
+    rgb(196, 214, 161) 59%,
+    rgb(189, 211, 147) 90%
+  );
+  .auto__container {
+    max-width: 1140px;
+  }
+  &__inner {
+    position: relative;
+    &-slider {
+      padding-bottom: 75px;
+    }
+    &-quote {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 345px;
+      display: flex;
+      transform: translate(-10%, -27%);
+      img {
+        width: 100%;
+      }
+    }
+    .slick {
+      &-track {
+        display: flex !important;
+      }
+      &-slide {
+        height: unset !important;
+      }
+      &-arrow {
+        width: 44px;
+        height: 44px;
+        border: 1px solid $mainDark;
+        border-radius: 50%;
+        position: absolute;
+        z-index: 3;
+        top: unset;
+        bottom: 0;
+        transform: translate(0);
+        transition: 0.3s ease;
+        &:hover {
+          background-color: $mainDark;
+          &::before {
+            border-color: $white;
+          }
+        }
+        &:focus {
+          background-color: $mainDark;
+          &::before {
+            border-color: $white;
+          }
+        }
+        &::before {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          width: 30%;
+          height: 30%;
+          content: "";
+          border-top: 2px solid $mainDark;
+          border-right: 2px solid $mainDark;
+          transform: translate(-70%, -50%) rotate(45deg);
+          opacity: 1 !important;
+          transition: 0.3s ease;
+        }
+      }
+      &-prev {
+        left: unset;
+        right: calc(50% + 8px);
+        &::before {
+          transform: translate(-30%, -50%) rotate(-135deg);
+        }
+      }
+      &-next {
+        right: unset;
+        left: calc(50% + 8px);
+      }
+    }
+  }
+  &Item {
+    text-align: center;
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    &__text {
+      margin-bottom: 30px;
+      color: $mainDark;
+    }
+    &__name {
+      color: $mainLight;
+      p {
+        margin-bottom: 8px;
+        text-transform: uppercase;
+      }
+    }
+  }
+}
+// 1800px
+@mixin reviews-xxxxxxlg-xxxxxxxlg {
+  .reviews {
+  }
+}
+// 1640px
+@mixin reviews-xxxxxlg-xxxxxxlg {
+  .reviews {
+  }
+}
+// 1450px
+@mixin reviews-xxxxlg-xxxxxlg {
+  .reviews {
+  }
+}
+// 1380px
+@mixin reviews-xxxlg-xxxxlg {
+  .reviews {
+  }
+}
+// 1250px
+@mixin reviews-xlg-xxlg-extra {
+  .reviews {
+  }
+}
+// 1180px
+@mixin reviews-xlg-xxlg {
+  .reviews {
+  }
+}
+// 1024px
+@mixin reviews-lg-xlg {
+  .reviews {
+    padding: 85px 0 40px;
+    .auto__container {
+      max-width: 920px;
+    }
+    &__inner {
+      &-quote {
+        width: 330px;
+        transform: translate(-5%, -20%);
+      }
+    }
+    &Item {
+      &__text {
+        p {
+          font-size: 28px;
+        }
+      }
+    }
+  }
+}
+// 930px
+@mixin reviews-md-lg {
+  .reviews {
+  }
+}
+// 750px
+@mixin reviews-sm-md {
+  .reviews {
+  }
+}
+// 650px
+@mixin reviews-sm-md-extra {
+  .reviews {
+    padding: 70px 0 60px;
+    .auto__container {
+      max-width: 520px;
+    }
+    &Item {
+      &__text {
+        margin-bottom: 50px;
+        p {
+          font-size: 24px;
+        }
+      }
+    }
+  }
+}
+// 540px
+@mixin reviews-xsm-sm {
+  .reviews {
+    padding: 50px 0 40px;
+    &__inner {
+      &-quote {
+        width: 260px;
+        transform: translate(-4%, -10%);
+      }
+      &-slider {
+        padding-bottom: 64px;
+      }
+      .slick {
+        &-arrow {
+          width: 40px;
+          height: 40px;
+        }
+      }
+    }
+    &Item {
+      &__text {
+        margin-bottom: 30px;
+        p {
+          font-size: 20px;
+          line-height: 140%;
+        }
+      }
+      &__name {
+        p {
+          font-size: 15px;
+        }
+        h6 {
+          font-size: 13px;
+        }
+      }
+    }
+  }
+}
+// 440px
+@mixin reviews-xxsm-xsm {
+  .reviews {
+  }
+}
